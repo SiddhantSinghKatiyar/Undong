@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      font-family: sans-serif;
+    }
+    
+    /* Simulate Navbar */
+    .navbar-sim {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 64px;
+      background: transparent;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 48px;
+      box-sizing: border-box;
+      z-index: 100;
+    }
+    .logo-sim {
+      color: white;
+      font-weight: bold;
+      font-size: 24px;
+    }
+    .links-sim {
+      display: flex;
+      gap: 36px;
+      color: white;
+      font-size: 15px;
+    }
+
+    .hero-simulation {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      background-color: #5b28b7;
+      background-image: 
+        linear-gradient(135deg, rgba(76, 26, 177, 0.4) 0%, rgba(20, 5, 55, 0.75) 100%), 
+        url('src/assets/bg-new-clean.png');
+      /* Resize: height is 100% minus 80px top offset */
+      background-size: auto calc(100% - 80px);
+      /* Position: right horizontally, 80px down vertically */
+      background-position: right top 80px;
+      background-repeat: no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      padding-left: 8%;
+      box-sizing: border-box;
+    }
+    .text-content {
+      max-width: 500px;
+      z-index: 10;
+      margin-top: 40px; /* offset for visual balance */
+    }
+    h1 {
+      font-size: 80px;
+      margin: 0 0 10px 0;
+      font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+      color: white;
+    }
+    p {
+      font-size: 24px;
+      margin-bottom: 30px;
+      color: white;
+    }
+    button {
+      padding: 16px 36px;
+      font-size: 16px;
+      font-weight: bold;
+      border-radius: 100px;
+      border: none;
+      background: white;
+      color: #5B4BFF;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="navbar-sim">
+    <div class="logo-sim">UNDONG</div>
+    <div class="links-sim">
+      <div>Why Choose Us</div>
+      <div>About Undong</div>
+      <div>Join Undong</div>
+    </div>
+  </div>
+  <div class="hero-simulation">
+    <div class="text-content">
+      <h1>UNDONG</h1>
+      <p>India’s first school sports performance ecosystem</p>
+      <button>Join Your Athlete Journey &rarr;</button>
+    </div>
+  </div>
+</body>
+</html>
